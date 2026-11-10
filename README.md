@@ -132,11 +132,9 @@ mindset   : "Ship fast. Learn faster."
 <td align="center" valign="top">
 
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900"/><br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/><br/>
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/><br/>
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+
 
 </td>
 <td align="center" valign="top">
@@ -153,7 +151,7 @@ mindset   : "Ship fast. Learn faster."
 
 <div align="center">
 
-<kbd>Python</kbd> <kbd>ML</kbd> <kbd>Deep Learning</kbd> <kbd>LLMs</kbd> <kbd>SQL</kbd> <kbd>Docker</kbd> <kbd>K8s</kbd> <kbd>CI/CD</kbd> <kbd>AWS</kbd> <kbd>Linux</kbd> <kbd>Git</kbd>
+<kbd>Python</kbd>   <kbd>LLMs</kbd> <kbd>SQL</kbd>  <kbd>CI/CD</kbd> <kbd>AWS</kbd>  <kbd>Git</kbd>
 
 </div>
 
@@ -168,17 +166,13 @@ mindset   : "Ship fast. Learn faster."
 ```text
 🧠 DATA & AI
 Python            ██████████████████░░  90%
-Machine Learning  ████████████████░░░░  80%
-Deep Learning     ███████████████░░░░░  75%
 SQL               ████████████████░░░░  80%
 Generative AI     ██████████████░░░░░░  70%
 
 ☁️ DEVOPS & CLOUD
-Docker            ███████████████░░░░░  75%
 CI/CD             ███████████████░░░░░  75%
 Linux & Bash      ████████████████░░░░  80%
 AWS               █████████████░░░░░░░  65%
-Kubernetes        ████████████░░░░░░░░  60%
 ```
 
 <div align="center">
@@ -192,15 +186,10 @@ mindmap
   root((Sumanth Bandla))
     Data Science
       Python
-      ML and DL
       SQL and Pandas
     Generative AI
       LLMs
       Prompting
-    DevOps
-      Docker
-      Kubernetes
-      CI/CD
     Cloud
       AWS
       Monitoring
@@ -221,8 +210,6 @@ pie showData
     title Focus Areas
     "Data Science and ML" : 30
     "Generative AI" : 25
-    "DevOps and CI/CD" : 25
-    "Cloud and Data Engineering" : 20
 ```
 
 ---
@@ -283,8 +270,6 @@ Deep-learning model that predicts Indian house prices, wrapped in a complete ful
 
 Delivery route planner combining quantum-inspired and classical algorithms for smarter, shorter routes.
 
-<img src="https://img.shields.io/badge/Optimization-00D4FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Quantum--Inspired-7B2FF7?style=flat-square"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Algorithms-E6522C?style=flat-square"/>
 
@@ -335,10 +320,10 @@ timeline
     title My Journey
     section Now
       2026 : Third year B.Tech CSE Data Science
-           : Building AI and DevOps projects
+           : Building AI  projects
     section Next
       2027 : Graduation
-           : AI/ML and Data Engineering roles
+           
 ```
 
 ```mermaid
@@ -347,8 +332,6 @@ gantt
     dateFormat YYYY-MM
     axisFormat %b %Y
     section Skills
-    ML and GenAI deep dive      :active, a1, 2026-10, 2026-12
-    Docker K8s CI/CD and AWS    :a2, 2026-11, 2027-02
     Data engineering pipelines  :a3, 2027-01, 2027-04
     section Career
     Projects and portfolio      :b1, 2026-10, 2027-03
@@ -364,9 +347,8 @@ gantt
 
 <table align="center">
 <tr>
-<td align="center" width="25%">🔭<br/><b>Building</b><br/><sub>AI + DevOps projects<br/>end-to-end pipelines</sub></td>
 <td align="center" width="25%">📚<br/><b>Learning</b><br/><sub>LLMs, MLOps,<br/>Data Engineering</sub></td>
-<td align="center" width="25%">🎯<br/><b>Targeting</b><br/><sub>AI/ML and Data Engineering<br/>roles and internships</sub></td>
+<td align="center" width="25%">🎯<br/><b>Targeting</b><br/><sub>Data science <br/>roles and internships</sub></td>
 <td align="center" width="25%">🤝<br/><b>Open To</b><br/><sub>Collabs, internships,<br/>real-world projects</sub></td>
 </tr>
 </table>
@@ -403,7 +385,6 @@ I automate things before breakfast — and I believe the best pipeline is the on
 ```text
 ┌──────────────────────────────────────────────────────────┐
 │  $ git commit -m "Learning → Building → Shipping"        │
-│  $ docker build -t my-ai-app . && docker run my-ai-app   │
 │  $ python train.py --epochs 100 --gpu                    │
 │                                                          │
 │  >> Thanks for visiting. Ship fast. Learn faster. ⚡     │
