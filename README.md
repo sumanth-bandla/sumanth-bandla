@@ -319,7 +319,7 @@ flowchart LR
 timeline
     title My Journey
     section Now
-      2026 : Third year B.Tech CSE Data Science
+      2026 : 4TH year B.Tech CSE Data Science
            : Building AI  projects
     section Next
       2027 : Graduation
